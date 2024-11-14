@@ -1,5 +1,6 @@
 Brandon's Cybersecurity Portfolio
 ***
-[Cisco Packet Tracer - Basic Network](https://github.com/Brelsen/Cybersecurity/wiki/packet-tracer-%E2%80%90-basic-network)
+Packet Tracer Basics:
+[Basic Network](https://github.com/Brelsen/Cybersecurity/wiki/packet-tracer-%E2%80%90-basic-network)
 
-[Cisco Packet Tracer - Basic SOHO](https://github.com/Brelsen/Cybersecurity/wiki/packet-tracer-%E2%80%90-basic-SOHO)
+[Basic SOHO](https://github.com/Brelsen/Cybersecurity/wiki/packet-tracer-%E2%80%90-basic-SOHO)
