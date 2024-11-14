@@ -1,4 +1,4 @@
-**Objectives: **Connect a laptop to the Office WLAN, Connect devices with Bluetooth technology, Tether a laptop to use a cellular network via a smartphone
+**Objectives:** Connect a laptop to the Office WLAN, Connect devices with Bluetooth technology, Tether a laptop to use a cellular network via a smartphone
 
 SOHO Configuration:
 
