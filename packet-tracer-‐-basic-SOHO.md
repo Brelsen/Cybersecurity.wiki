@@ -37,9 +37,11 @@ Enabling Bluetooth on the phone
 Pairing laptop and phone
 ![cellular_global_tethering](https://github.com/user-attachments/assets/e2138474-75c1-4902-a030-f4224a51a874)
 
+
 ![cellular_tether_bluetooth_connection](https://github.com/user-attachments/assets/0155e18a-00b3-41c2-8854-055c2c419359)
 
-tethering laptop to access point
+
+tethering the laptop to access point
 ![tether_access_point](https://github.com/user-attachments/assets/2e1f35e5-e072-4961-80f4-aa0147821e08)
 
 checking connectivity
